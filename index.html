@@ -403,14 +403,6 @@
   .footer-bottom a{color:#fff;font-weight:400}
   .footer-bottom a:hover{color:var(--amber-light)}
 
-  /* Fixed mobile call bar */
-  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;background:var(--forest-900);border-top:1px solid rgba(255,255,255,.12);padding:10px 14px;gap:10px;box-shadow:0 -10px 30px -14px rgba(0,0,0,.5)}
-  .callbar .cb-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.85em 1em;border-radius:12px;font-weight:700;font-size:1rem}
-  .callbar .cb-call{background:var(--amber);color:#241503}
-  .callbar .cb-text{background:#fff;color:var(--forest-900)}
-  .callbar svg{width:1.15em;height:1.15em}
-  @media(max-width:720px){.callbar{display:flex}body{padding-bottom:70px}.site-footer{padding-bottom:84px}}
-
   /* Reveal */
   .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),filter .8s cubic-bezier(.2,.7,.2,1);will-change:opacity,transform,filter}
   .reveal.in{opacity:1;transform:none;filter:none;will-change:auto}
@@ -868,15 +860,6 @@
     </div>
   </div>
 </footer>
-
-<!-- Fixed mobile call bar -->
-<div class="callbar">
-  <a class="cb-btn cb-call" href="tel:+17276782099">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.94.36 1.86.7 2.74a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.34-1.34a2 2 0 0 1 2.11-.45c.88.34 1.8.57 2.74.7A2 2 0 0 1 22 16.92Z"/></svg>
-    Call now
-  </a>
-  <a class="cb-btn cb-text" href="sms:+17276782099">Text a photo</a>
-</div>
 
 <script>
 (function(){
